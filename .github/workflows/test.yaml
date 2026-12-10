@@ -39,7 +39,7 @@ jobs:
           cache: true
 
       - name: Install dependencies
-        run: pdm install
+        run: pdm sync -G dev --no-self
 
       - name: Set python PATH
         run: echo "PYTHONPATH=$PWD" >> $GITHUB_ENV
